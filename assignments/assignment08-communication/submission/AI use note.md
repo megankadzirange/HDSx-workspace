@@ -1,0 +1,1 @@
+AI was used to draft the plain language summary and source note. This was double-checked by corroborating findings with summaries from previous assignments and double-checking that numbers aligned with the figure generated 
